@@ -1,0 +1,46 @@
+name: Bug Report / 问题反馈
+description: Report a bug in WePress for Obsidian (please do not post license keys or AppSecrets)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请勿粘贴授权码、微信公众号 AppSecret 或私人笔记全文。
+        Please do not include license keys, AppSecrets, tokens, or private notes.
+  - type: input
+    id: wepress-version
+    attributes:
+      label: WePress 版本 / Version
+      placeholder: "e.g. 1.11.0"
+    validations:
+      required: true
+  - type: input
+    id: obsidian-version
+    attributes:
+      label: Obsidian 版本 / Obsidian Version
+      placeholder: "e.g. 1.7.7"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 目标平台 / Target Platform
+      options:
+        - WeChat Official Account (公众号)
+        - Zhihu (知乎)
+        - Xiaohongshu (小红书)
+        - Local Preview / Theme
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / Description & Steps to Reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: 最小复现示例或截图（可选）/ Minimal Repro or Screenshots
