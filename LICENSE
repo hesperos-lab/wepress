@@ -1,0 +1,28 @@
+Hesperos Lab End-User License Agreement (EULA)
+Copyright (c) 2026 Hesperos Lab (https://wepress.sukli.top). All rights reserved.
+
+1. Scope of License
+   WePress is proprietary closed-source software distributed as compiled plugin
+   assets (main.js, manifest.json, styles.css) and documentation. You are
+   granted a limited, non-exclusive, non-transferable, revocable license to
+   install and use the plugin in Obsidian under the Free Tier or an active Pro
+   subscription.
+
+2. Restrictions
+   Except as expressly permitted by applicable law, you may not redistribute,
+   sublicense, rent, resell, reverse engineer, decompile, disassemble, or bypass
+   licensing checks in the software.
+
+3. Data & Privacy
+   Notes remain local in your Obsidian vault. Network calls occur only when you
+   explicitly invoke publishing, image upload, sign-in, license validation, or
+   update checks.
+
+4. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+5. Contact
+   Support: support@hesperosai.com
+   Issues:  https://github.com/hesperos-lab/wepress/issues
