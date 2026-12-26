@@ -1,0 +1,21 @@
+name: Feature Request / 功能建议
+description: Suggest a theme, layout tweak, or workflow improvement for WePress
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景与痛点 / Problem Statement
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 期望效果 / Proposed Solution
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 参考样式或补充说明（可选）/ Additional Context
