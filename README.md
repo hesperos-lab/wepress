@@ -1,8 +1,8 @@
-# WePress for Obsidian
+# WePress for Obsidian — 微信公众号 / 知乎 / 小红书一键排版与直推工作台
 
-> **Closed-source Plugin Notice / 闭源插件说明**
+> **官网与场景指南**: [wepress.sukli.top](https://wepress.sukli.top/) · [微信公众号排版指南](https://wepress.sukli.top/for/wechat-mp/) · [知乎/小红书/学术长文指南](https://wepress.sukli.top/for/) · [AI 一键安装说明](https://wepress.sukli.top/install.md)
 >
-> WePress is a **closed-source** commercial plugin distributed as compiled release artifacts (`main.js`, `manifest.json`, `styles.css`). This public repository hosts official releases, documentation, and the issue tracker only. Official Obsidian Community Plugin reviewers may request read-only access to the dedicated review snapshot repository upon submission.
+> **Closed-source Plugin Notice / 闭源插件说明**: WePress is a **closed-source** commercial plugin distributed as compiled release artifacts (`main.js`, `manifest.json`, `styles.css`). This public repository hosts official releases, documentation, and the issue tracker only. Official Obsidian Community Plugin reviewers may request read-only access to the dedicated review snapshot repository upon submission.
 
 WePress helps you turn Obsidian Markdown notes into publication-ready layouts for **WeChat Official Accounts (公众号)**, **Zhihu (知乎)**, and **Xiaohongshu (小红书)**—with local image pre-compression, crisp vector math rendering, rich theme presets, and one-click draft publishing.
 
@@ -60,5 +60,6 @@ WePress 是面向 Obsidian 的多平台智能排版与发布工作台，支持�
 ## Support & Feedback / 问题反馈
 
 - **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/hesperos-lab/wepress/issues)
-- **Website**: https://wepress.sukli.top
+- **Official Website & Guides**: [https://wepress.sukli.top/](https://wepress.sukli.top/) · [https://wepress.sukli.top/for/](https://wepress.sukli.top/for/)
+- **Hesperos Ecosystem**: [Hesperos Home](https://hesperosai.com/) · [MindLoom](https://mindloom.hesperosai.com/) · [Zotero Assistant](https://za.hesperosai.com/) · [WikiLoom](https://github.com/hesperos-lab/wikiloom)
 - **Support Email**: support@hesperosai.com
