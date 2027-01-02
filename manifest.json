@@ -1,10 +1,10 @@
 {
   "id": "wepress",
   "name": "WePress",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "minAppVersion": "1.4.0",
   "description": "Format Markdown notes into publication-ready layouts for WeChat MP, Zhihu, and Xiaohongshu with local image compression, vector math rendering, and one-click draft publishing (Closed source).",
-  "author": "WePress",
+  "author": "云起",
   "authorUrl": "https://wepress.sukli.top",
   "isDesktopOnly": false
 }
